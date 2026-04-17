@@ -1,0 +1,27 @@
+# Dataset - never commit
+data/
+
+# Model outputs
+checkpoints/
+generated_samples/
+logs/
+
+# Keras/TF weights
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
